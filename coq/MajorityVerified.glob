@@ -1,0 +1,282 @@
+DIGEST ccc93ea6c57b3d1a8c57720d5cf9620b
+FMajorityVerified
+R253:258 Coq.ZArith.ZArith <> <> lib
+R276:279 Coq.Lists.List <> <> lib
+R297:300 Coq.Bool.Bool <> <> lib
+R318:320 Coq.micromega.Lia <> <> lib
+R331:343 Coq.Lists.List ListNotations <> mod
+def 404:417 <> hamming_weight
+R425:428 Coq.Init.Datatypes <> list ind
+R430:433 Coq.Init.Datatypes <> bool ind
+binder 420:421 <> xs:1
+R438:440 Coq.Init.Datatypes <> nat ind
+R453:454 MajorityVerified <> xs:1 var
+R465:466 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R481:484 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R477:480 Coq.Init.Datatypes <> true constr
+R492:492 Coq.Init.Datatypes <> S constr
+R495:508 MajorityVerified <> hamming_weight:2 def
+R524:527 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R519:523 Coq.Init.Datatypes <> false constr
+R535:548 MajorityVerified <> hamming_weight:2 def
+def 573:580 <> majority
+R588:591 Coq.Init.Datatypes <> list ind
+R593:596 Coq.Init.Datatypes <> bool ind
+binder 583:584 <> xs:4
+R601:604 Coq.Init.Datatypes <> bool ind
+R611:617 Coq.Arith.PeanoNat Nat leb def
+R622:635 MajorityVerified <> hamming_weight def
+R637:638 MajorityVerified <> xs:4 var
+def 652:654 <> dot
+R662:665 Coq.Init.Datatypes <> list ind
+R667:667 Coq.Numbers.BinNums <> Z ind
+binder 657:658 <> ws:5
+R676:679 Coq.Init.Datatypes <> list ind
+R681:684 Coq.Init.Datatypes <> bool ind
+binder 671:672 <> xs:6
+R689:689 Coq.Numbers.BinNums <> Z ind
+R706:707 MajorityVerified <> xs:6 var
+R702:703 MajorityVerified <> ws:5 var
+R718:719 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R736:737 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R749:752 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R759:762 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R770:770 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R789:792 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R793:795 MajorityVerified <> dot:7 def
+def 824:827 <> gate
+R835:838 Coq.Init.Datatypes <> list ind
+R840:840 Coq.Numbers.BinNums <> Z ind
+binder 830:831 <> ws:10
+R848:848 Coq.Numbers.BinNums <> Z ind
+binder 844:844 <> b:11
+R857:860 Coq.Init.Datatypes <> list ind
+R862:865 Coq.Init.Datatypes <> bool ind
+binder 852:853 <> xs:12
+R870:873 Coq.Init.Datatypes <> bool ind
+R880:884 Coq.ZArith.BinInt Z geb def
+R896:898 Coq.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R887:889 MajorityVerified <> dot def
+R891:892 MajorityVerified <> ws:10 var
+R894:895 MajorityVerified <> xs:12 var
+R899:899 MajorityVerified <> b:11 var
+def 1115:1119 <> ones8
+R1123:1126 Coq.Init.Datatypes <> list ind
+R1128:1128 Coq.Numbers.BinNums <> Z ind
+R1133:1133 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1135:1136 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1138:1139 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1141:1142 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1144:1145 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1147:1148 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1150:1151 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1153:1154 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1156:1156 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+def 1171:1177 <> predict
+R1185:1188 Coq.Init.Datatypes <> list ind
+R1190:1193 Coq.Init.Datatypes <> bool ind
+binder 1180:1181 <> xs:13
+R1198:1201 Coq.Init.Datatypes <> bool ind
+R1208:1211 MajorityVerified <> gate def
+R1213:1217 MajorityVerified <> ones8 def
+R1224:1225 MajorityVerified <> xs:13 var
+def 1261:1270 <> all_inputs
+R1277:1279 Coq.Init.Datatypes <> nat ind
+binder 1273:1273 <> n:14
+R1284:1287 Coq.Init.Datatypes <> list ind
+R1290:1293 Coq.Init.Datatypes <> list ind
+R1295:1298 Coq.Init.Datatypes <> bool ind
+R1312:1312 MajorityVerified <> n:14 var
+R1323:1323 Coq.Init.Datatypes <> O constr
+R1328:1328 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1331:1331 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1329:1330 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R1337:1337 Coq.Init.Datatypes <> S constr
+R1361:1370 MajorityVerified <> all_inputs:15 def
+binder 1353:1356 <> prev:17
+R1403:1406 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1382:1384 Coq.Lists.List <> map def
+R1399:1402 MajorityVerified <> prev:17 var
+R1387:1390 Coq.Init.Datatypes <> cons constr
+R1392:1396 Coq.Init.Datatypes <> false constr
+R1407:1409 Coq.Lists.List <> map def
+R1423:1426 MajorityVerified <> prev:17 var
+R1412:1415 Coq.Init.Datatypes <> cons constr
+R1417:1420 Coq.Init.Datatypes <> true constr
+def 1447:1456 <> verify_all
+R1460:1463 Coq.Init.Datatypes <> bool ind
+R1470:1476 Coq.Lists.List <> forallb def
+R1527:1536 MajorityVerified <> all_inputs def
+binder 1483:1484 <> xs:18
+R1489:1496 Coq.Bool.Bool <> eqb def
+R1499:1505 MajorityVerified <> predict def
+R1507:1508 MajorityVerified <> xs:18 var
+R1512:1519 MajorityVerified <> majority def
+R1521:1522 MajorityVerified <> xs:18 var
+prf 1586:1611 <> network_correct_exhaustive
+R1625:1627 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1615:1624 MajorityVerified <> verify_all def
+R1628:1631 Coq.Init.Datatypes <> true constr
+prf 1717:1744 <> network_correct_constructive
+binder 1755:1756 <> x0:19
+binder 1758:1759 <> x1:20
+binder 1761:1762 <> x2:21
+binder 1764:1765 <> x3:22
+binder 1767:1768 <> x4:23
+binder 1770:1771 <> x5:24
+binder 1773:1774 <> x6:25
+binder 1776:1777 <> x7:26
+R1822:1826 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1782:1788 MajorityVerified <> predict def
+R1790:1790 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1793:1794 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1797:1798 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1801:1802 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1805:1806 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1809:1810 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1813:1814 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1817:1818 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1821:1821 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1791:1792 MajorityVerified <> x0:19 var
+R1795:1796 MajorityVerified <> x1:20 var
+R1799:1800 MajorityVerified <> x2:21 var
+R1803:1804 MajorityVerified <> x3:22 var
+R1807:1808 MajorityVerified <> x4:23 var
+R1811:1812 MajorityVerified <> x5:24 var
+R1815:1816 MajorityVerified <> x6:25 var
+R1819:1820 MajorityVerified <> x7:26 var
+R1827:1834 MajorityVerified <> majority def
+R1836:1836 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1839:1840 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1843:1844 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1847:1848 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1851:1852 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1855:1856 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1859:1860 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1863:1864 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1867:1867 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1837:1838 MajorityVerified <> x0:19 var
+R1841:1842 MajorityVerified <> x1:20 var
+R1845:1846 MajorityVerified <> x2:21 var
+R1849:1850 MajorityVerified <> x3:22 var
+R1853:1854 MajorityVerified <> x4:23 var
+R1857:1858 MajorityVerified <> x5:24 var
+R1861:1862 MajorityVerified <> x6:25 var
+R1865:1866 MajorityVerified <> x7:26 var
+prf 2022:2033 <> dot_ones8_hw
+binder 2044:2045 <> x0:27
+binder 2047:2048 <> x1:28
+binder 2050:2051 <> x2:29
+binder 2053:2054 <> x3:30
+binder 2056:2057 <> x4:31
+binder 2059:2060 <> x5:32
+binder 2062:2063 <> x6:33
+binder 2065:2066 <> x7:34
+R2113:2117 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2071:2073 MajorityVerified <> dot def
+R2075:2079 MajorityVerified <> ones8 def
+R2081:2081 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2084:2085 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2088:2089 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2092:2093 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2096:2097 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2100:2101 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2104:2105 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2108:2109 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2112:2112 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2082:2083 MajorityVerified <> x0:27 var
+R2086:2087 MajorityVerified <> x1:28 var
+R2090:2091 MajorityVerified <> x2:29 var
+R2094:2095 MajorityVerified <> x3:30 var
+R2098:2099 MajorityVerified <> x4:31 var
+R2102:2103 MajorityVerified <> x5:32 var
+R2106:2107 MajorityVerified <> x6:33 var
+R2110:2111 MajorityVerified <> x7:34 var
+R2118:2125 Coq.ZArith.BinInt Z of_nat def
+R2128:2141 MajorityVerified <> hamming_weight def
+R2143:2143 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2146:2147 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2150:2151 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2154:2155 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2158:2159 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2162:2163 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2166:2167 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2170:2171 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2174:2174 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2144:2145 MajorityVerified <> x0:27 var
+R2148:2149 MajorityVerified <> x1:28 var
+R2152:2153 MajorityVerified <> x2:29 var
+R2156:2157 MajorityVerified <> x3:30 var
+R2160:2161 MajorityVerified <> x4:31 var
+R2164:2165 MajorityVerified <> x5:32 var
+R2168:2169 MajorityVerified <> x6:33 var
+R2172:2173 MajorityVerified <> x7:34 var
+prf 2275:2291 <> gate_iff_majority
+binder 2302:2303 <> x0:35
+binder 2305:2306 <> x1:36
+binder 2308:2309 <> x2:37
+binder 2311:2312 <> x3:38
+binder 2314:2315 <> x4:39
+binder 2317:2318 <> x5:40
+binder 2320:2321 <> x6:41
+binder 2323:2324 <> x7:42
+R2377:2381 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2329:2332 MajorityVerified <> gate def
+R2334:2338 MajorityVerified <> ones8 def
+R2345:2345 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2348:2349 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2352:2353 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2356:2357 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2360:2361 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2364:2365 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2368:2369 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2372:2373 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2376:2376 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2346:2347 MajorityVerified <> x0:35 var
+R2350:2351 MajorityVerified <> x1:36 var
+R2354:2355 MajorityVerified <> x2:37 var
+R2358:2359 MajorityVerified <> x3:38 var
+R2362:2363 MajorityVerified <> x4:39 var
+R2366:2367 MajorityVerified <> x5:40 var
+R2370:2371 MajorityVerified <> x6:41 var
+R2374:2375 MajorityVerified <> x7:42 var
+R2382:2388 Coq.Arith.PeanoNat Nat leb def
+R2393:2406 MajorityVerified <> hamming_weight def
+R2408:2408 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2411:2412 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2415:2416 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2419:2420 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2423:2424 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2427:2428 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2431:2432 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2435:2436 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2439:2439 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2409:2410 MajorityVerified <> x0:35 var
+R2413:2414 MajorityVerified <> x1:36 var
+R2417:2418 MajorityVerified <> x2:37 var
+R2421:2422 MajorityVerified <> x3:38 var
+R2425:2426 MajorityVerified <> x4:39 var
+R2429:2430 MajorityVerified <> x5:40 var
+R2433:2434 MajorityVerified <> x6:41 var
+R2437:2438 MajorityVerified <> x7:42 var
+def 2702:2715 <> count_majority
+R2722:2724 Coq.Init.Datatypes <> nat ind
+binder 2718:2718 <> n:43
+R2729:2731 Coq.Init.Datatypes <> nat ind
+R2738:2743 Coq.Init.Datatypes <> length def
+R2746:2751 Coq.Lists.List <> filter def
+R2778:2787 MajorityVerified <> all_inputs def
+R2789:2789 MajorityVerified <> n:43 var
+binder 2758:2759 <> xs:44
+R2764:2771 MajorityVerified <> majority def
+R2773:2774 MajorityVerified <> xs:44 var
+prf 2801:2823 <> majority_distribution_8
+R2845:2847 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2829:2842 MajorityVerified <> count_majority def
+prf 2929:2951 <> minority_distribution_8
+R2980:2982 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2961:2963 Coq.Init.Peano <> ::nat_scope:x_'-'_x not
+R2964:2977 MajorityVerified <> count_majority def
+R3305:3330 MajorityVerified <> network_correct_exhaustive thm
+R3351:3378 MajorityVerified <> network_correct_constructive thm
+R3399:3415 MajorityVerified <> gate_iff_majority thm
